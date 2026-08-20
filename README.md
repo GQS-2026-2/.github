@@ -17,8 +17,6 @@ Este espaço foi criado para disponibilizar exemplos práticos dos principais co
 - Graduada em Sistemas de Informação - UFOP/JM  
 - Áreas de atuação: Desenvolvimento de sistemas, otimização, sistemas inteligentes, *machine learning*.  
 
-📧 **Contato:** rafaela.cruz@ulife.com.br  
-
 ## 🎯 Objetivos da UC  
 - Analisar diferentes modelos de qualidade de processos.  
 - Aplicar gestão de configuração e versionamento de software.  
